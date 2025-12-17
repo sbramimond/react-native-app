@@ -29,7 +29,6 @@ export default function Index() {
           allowsInlineMediaPlayback={true}
           source={{ uri: 'https://www.baidu.com/' }}
           // source={{ uri: 'file:///android_asset/Static.bundle/index.html' }}
-          // source={{ uri: 'http://10.0.2.15:8899' }}
           javaScriptEnabled={true}
           domStorageEnabled={true}
           mixedContentMode="compatibility"
